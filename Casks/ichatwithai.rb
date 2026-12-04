@@ -1,6 +1,6 @@
 cask "ichatwithai" do
-  version "1.0.0"
-  sha256 "b8ac75a15935fafe2a2a2aecc293d7d74649274858dd9d98320e315778f7ba7a"
+  version "1.1.0"
+  sha256 "db0a63a9ee0e0ac37c7243560a0bb3aab984cabfa5129f66f790973996d1a57e"
 
   url "https://github.com/yangjiannan2018/ichatwithai-releases/releases/download/v#{version}/iChatWithAI-#{version}.zip"
   name "iChatWithAI"
